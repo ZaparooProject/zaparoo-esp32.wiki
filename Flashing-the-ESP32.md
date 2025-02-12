@@ -17,7 +17,7 @@
 * [PN532 & NDEF](https://github.com/ZaparooProject/PN532)  
 ### RC522 Module Only:  
 * [NDEF](https://github.com/TheNitek/NDEF)
-* [MFRC522](https://github.com/ZaparooProject/rfid)  
+* [MFRC522](https://github.com/MintyTrebor/rfid)  
   
 ## Download the Project & Prepare to Flash
 1. Clone/Download this repository and extract all the files into a folder of your choice.  
