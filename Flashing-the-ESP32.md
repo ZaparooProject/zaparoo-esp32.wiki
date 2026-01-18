@@ -14,7 +14,7 @@
 * [AsyncTCP](https://github.com/ESP32Async/AsyncTCP) (1.1.4) Note: The one listed in the library manager is an older fork and will cause issues
 
 ### PN532 Module Only:  
-* [PN532 & NDEF](https://github.com/ZaparooProject/PN532)  
+* [PN532 & NDEF](https://github.com/MintyTrebor/PN532)  
 ### RC522 Module Only:  
 * [NDEF](https://github.com/TheNitek/NDEF)
 * [MFRC522](https://github.com/MintyTrebor/rfid)  
